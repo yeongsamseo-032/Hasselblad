@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- XCD medium-format outer lens barrel -->
+    <path
+        android:fillColor="#D4D4D8"
+        android:pathData="M54,27 A27,27 0 1,0 54,81 A27,27 0 1,0 54,27 Z" />
+    <path
+        android:fillColor="#18181B"
+        android:pathData="M54,31 A23,23 0 1,0 54,77 A23,23 0 1,0 54,31 Z" />
+    <!-- Hasselblad signature orange inner ring -->
+    <path
+        android:fillColor="#FF6B00"
+        android:pathData="M54,39 A15,15 0 1,0 54,69 A15,15 0 1,0 54,39 Z" />
+    <!-- Deep glass core -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M54,43 A11,11 0 1,0 54,65 A11,11 0 1,0 54,43 Z" />
+    <!-- Glass reflection -->
+    <path
+        android:fillColor="#66FFFFFF"
+        android:pathData="M49,47 A3.5,3.5 0 1,0 49,54 A3.5,3.5 0 1,0 49,47 Z" />
+    <!-- Iconic orange shutter dot on top-left -->
+    <path
+        android:fillColor="#FF6B00"
+        android:pathData="M27,15 A4.5,4.5 0 1,0 27,24 A4.5,4.5 0 1,0 27,15 Z" />
+</vector>

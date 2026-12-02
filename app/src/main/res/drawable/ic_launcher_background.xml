@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Hasselblad matte graphite body -->
+    <path
+        android:fillColor="#141414"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- Top brushed metal grip strip -->
+    <path
+        android:fillColor="#262626"
+        android:pathData="M0,0h108v24h-108z" />
+    <!-- Subtle Hasselblad orange accent line -->
+    <path
+        android:fillColor="#FF6B00"
+        android:pathData="M0,23h108v1.5h-108z" />
+</vector>
